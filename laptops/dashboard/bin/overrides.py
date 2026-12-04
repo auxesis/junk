@@ -1,0 +1,20 @@
+# title substring -> (cpu, note)
+OVR={
+ 'Lenovo ThinkPad T14 G7 AMD Ryzen 7 32GB 512GB 5G Touchscreen':('AMD Ryzen AI 7 PRO 450','Title says only “AMD Ryzen 7”; the CPU model is from the description.'),
+ 'Lenovo ThinkBook 16 G9 Core 7 32GB':('Intel Core 7 240H','Title says only “Core 7”; the CPU model is from the description.'),
+ 'Lenovo ThinkBook 14 G9 Core 7 32GB':('Intel Core 7 240H','Title says only “Core 7”; the CPU model is from the description.'),
+ 'OneRugged N15M':('Intel Core Ultra 5 125H','Title says “Core i5”; the description says “i5-125H”, scored as the Core Ultra 5 125H.'),
+ 'Lenovo ThinkPad P14s G6 AMD Ryzen 64GB':('AMD Ryzen AI 9 HX PRO 370','Title says only “AMD Ryzen”; the description says “Ryzen9 AI Pro 370”.'),
+ 'HP Zbook 8 G1a 14" AMD Ryzen AI 9':('AMD Ryzen AI 9 HX PRO 375','Title says only “Ryzen AI 9”; the CPU model is from the description.'),
+ 'Apple iMac 27" 5K 2019 i9 3.6 GHz':('Intel Core i9-9900K','Title says only “i9 3.6 GHz 8 Core”, which in the 2019 27-inch iMac is the i9-9900K.'),
+ 'Apple MacBook Pro 2019 13" Touch Bar i5 8GB':('Intel Core i5-8257U','Title says only “i5”; the description says “8257U”.'),
+ 'Apple iMac 21.5" Late 2013 i5 8GB RAM 1TB HDD macOS Catalina|4570R':('Intel Core i5-4570R','Title says only “i5”; the description says “4570R”.'),
+ 'HP ProBook 4 G2a AMD Ryzen 7 16GB':('AMD Ryzen AI 7 445','Title says only “AMD Ryzen 7”; the description says “Ryzen AI 7 445”.'),
+ 'Asus Vivobook S 15 15.6" Snapdragon X Plus':('Qualcomm Snapdragon X Plus X1P-42-100','Title says only “Snapdragon X Plus”; the description says “X1P 42”, scored as the X1P-42-100.'),
+ 'ASUS ExpertBook P1 14" Core i5 16GB':('Intel Core 5 210H','Title says “Core i5”; the description says “i5-210H”, scored as the Core 5 210H.'),
+ 'Core i7 16GB 512GB – Brand New|ExpertBook B1':('Intel Core 7 150U','Title says “Core i7”; the description says “i7-150U”, scored as the Core 7 150U.'),
+ 'Core i5 16GB 512GB – Brand New|ExpertBook B1':('Intel Core 5 120U','Title says “Core i5”; the description says “i5-120U”, scored as the Core 5 120U.'),
+ 'Apple iMac 27" 5K 2019 i9 8 Core':('Intel Core i9-9900K','Title says only “i9 8 Core”, which in the 2019 27-inch iMac is the i9-9900K.'),
+ 'Apple Mac Pro A1481 2013 Xeon E5 6-Core':('Intel Xeon E5-1650 v2','Title says only “Xeon E5 6-Core”, which in the 2013 Mac Pro is the E5-1650 v2.'),
+ 'Apple iMac 21.5" FHD 2017 i5':('Intel Core i5-7360U','Title says only “i5”; the 2017 21.5-inch non-Retina iMac has only the i5-7360U.'),
+}
