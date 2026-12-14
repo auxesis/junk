@@ -77,6 +77,8 @@ for r in rows:
     if not s: drop.append(r); print('NO SCORE',key); continue
     if re.search(r'No (?:HDD|SSD|Storage)|Barebone',r['listing'],re.I):
         note=(note+' ' if note else '')+'Sold without a drive (barebone).'
+    if r['store']=='Australian Computer Traders' and os.environ.get('ACT_AS_OF'):
+        note=(note+' ' if note else '')+f"Price and stock as of {os.environ['ACT_AS_OF']}; this store couldn't be re-checked."
     cpu_disp=('2× ' if r['cpu_n']==2 else '')+c
     out.append(dict(url=r['url'],store=r['store'],device=device(r),type=r['type'],ram_gb=r['ram_gb'],listing=r['listing'],grade=r['grade'],price_aud=int(r['price_aud']) if r['price_aud']==int(r['price_aud']) else r['price_aud'],cpu=cpu_disp,cpu_mark=s[0],single_thread=s[1],passmark_url=s[2],note=note))
 out.sort(key=lambda x:-x['cpu_mark'])

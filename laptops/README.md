@@ -21,11 +21,13 @@ hardcoded in `report.py` from the individual `cpu.php` pages.
 ## 8 GB+ dashboard data
 
 [`dashboard/listings-8gb.json`](dashboard/listings-8gb.json) feeds the
-"8 GB+ Computer CPU Value" dashboard: 1,490 in-stock laptops, desktops and mini
+"8 GB+ Computer CPU Value" dashboard: 1,452 in-stock laptops, desktops and mini
 PCs with 8 GB of RAM or more from australiancomputertraders.com.au,
 untech.com.au, ozlaptops.com.au, reboot-it.com.au and
-computerandlaptopsales.com.au (4 Dec 2026), each with its CPU's PassMark CPU
-Mark and single-thread score.
+computerandlaptopsales.com.au, each with its CPU's PassMark CPU Mark and
+single-thread score. Refreshed 14 Dec 2026; Australian Computer Traders
+rate-limited that run, so its rows are from 4 Dec (set `ACT_AS_OF` when running
+`finalize.py` with carried-over ACT data, and each of its rows says so).
 
 `dashboard/run.sh` rebuilds it:
 
