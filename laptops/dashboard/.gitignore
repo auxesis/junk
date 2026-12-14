@@ -1,0 +1,11 @@
+pages/
+act/
+shop/
+cls/
+pt/
+act_all.json
+shop_cand.json
+shop_rows.json
+rows.json
+rows_cpu.json
+__pycache__/
